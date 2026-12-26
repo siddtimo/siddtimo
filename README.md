@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Siddhartha%20Patel&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Steganography%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Machine%20Learning&descAlignY=58&descSize=17&animation=fadeIn" alt="Siddhartha Patel banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Siddhartha%20Patel&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Steganography%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Machine%20Learning&descAlignY=58&descSize=17" alt="Siddhartha Patel banner" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Siddhartha+Patel+%F0%9F%91%8B;Semester+7+B.E.+CSE+%40+BMSIT%2C+Bengaluru;Hiding+secrets+in+pixels+%26+sound+with+AI;Building+full-stack+apps+that+ship" alt="Typing introduction"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=38BDF8&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Siddhartha+Patel+%F0%9F%91%8B;Semester+7+B.E.+CSE+%40+BMSIT%2C+Bengaluru;Hiding+secrets+in+pixels+%26+sound+with+AI;Building+full-stack+apps+that+ship" alt="Typing introduction"/></a>
 
 <p>
   <a href="https://www.linkedin.com/in/siddhartha-patel-b26109242"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -113,12 +113,13 @@ class SiddharthaPatel:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=siddtimo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="Siddhartha's GitHub stats" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siddtimo&theme=tokyonight" alt="Siddhartha's GitHub stats" height="170"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddtimo&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub streak" height="170"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddtimo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top languages" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=siddtimo&theme=tokyonight" alt="Top languages by repository" height="170"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siddtimo&theme=tokyonight" alt="Most committed language" height="170"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=siddtimo&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff" alt="Contribution activity graph" width="95%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=siddtimo&theme=tokyonight" alt="Profile details and contribution timeline" width="95%"/>
 
 </div>
 
@@ -129,9 +130,9 @@ class SiddharthaPatel:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddtimo/siddtimo/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/siddtimo/siddtimo/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/siddtimo/siddtimo/output/github-contribution-grid-snake.svg" width="95%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/siddtimo/siddtimo/output/github-contribution-grid-snake-dark.svg?v=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/siddtimo/siddtimo/output/github-contribution-grid-snake.svg?v=2"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/siddtimo/siddtimo/output/github-contribution-grid-snake.svg?v=2" width="95%"/>
 </picture>
 
 </div>
